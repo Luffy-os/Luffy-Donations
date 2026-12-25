@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c100e">
+  <meta name="description" content="Support independent Android development with a voluntary UPI contribution.">
+  <title>Support Development</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c100e;
+      --line: rgba(220,235,224,.13);
+      --muted: #a6b2aa;
+      --text: #f2f5f1;
+      --accent: #c6e6d0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 30px 18px;
+      display: grid; place-items: center; color: var(--text);
+      background:
+        radial-gradient(ellipse at 15% 10%, rgba(91,139,105,.18), transparent 38%),
+        radial-gradient(ellipse at 90% 90%, rgba(143,164,126,.10), transparent 34%),
+        var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .wrap { width: min(100%, 460px); }
+    .topline {
+      display:flex; align-items:center; justify-content:center; gap:9px;
+      margin: 0 0 22px; color:#c9d5cc; font-size:12px;
+      letter-spacing:.18em; text-transform:uppercase; font-weight:650;
+      text-align:center;
+    }
+    .mark {
+      width:8px; height:8px; flex:0 0 8px; border-radius:50%;
+      background:#b9e0c5; box-shadow:0 0 14px rgba(185,224,197,.65);
+    }
+    .card {
+      padding:clamp(24px,6vw,34px); border:1px solid var(--line);
+      border-radius:28px;
+      background:linear-gradient(145deg, rgba(31,40,34,.96), rgba(17,22,19,.98));
+      box-shadow:0 28px 90px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.045);
+      text-align:center;
+    }
+    .eyebrow {
+      margin:0 0 12px; color:var(--accent); font-size:11px;
+      font-weight:700; letter-spacing:.2em; text-transform:uppercase;
+    }
+    h1 {
+      margin:0; font-size:clamp(29px,8vw,38px); line-height:1.12;
+      letter-spacing:-.045em; font-weight:720;
+    }
+    .intro {
+      max-width:330px; margin:14px auto 25px; color:var(--muted);
+      font-size:14px; line-height:1.65;
+    }
+    .qr-shell {
+      width:min(100%, 310px); margin:0 auto; padding:12px;
+      border-radius:22px; background:#fff;
+      box-shadow:0 12px 38px rgba(0,0,0,.25);
+    }
+    .qr-shell img {
+      display:block; width:100%; height:auto; aspect-ratio:1 / 1;
+      object-fit:contain; border-radius:11px;
+    }
+    .scan { margin:19px 0 0; color:#e8eee9; font-size:14px; font-weight:650; }
+    .hint { margin:7px 0 0; color:var(--muted); font-size:12px; line-height:1.55; }
+    .rule { height:1px; margin:25px 0 17px; background:var(--line); }
+    .secure {
+      display:flex; align-items:center; justify-content:center; gap:7px;
+      color:#aebbb1; font-size:11px; letter-spacing:.02em;
+    }
+    .secure svg { width:14px; height:14px; opacity:.85; flex:0 0 14px; }
+    footer { padding:18px 8px 0; text-align:center; color:#77827a; font-size:11px; letter-spacing:.04em; }
+    @media (prefers-reduced-motion:no-preference) {
+      .card { animation:rise .55s ease-out both; }
+      @keyframes rise { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topline"><span class="mark"></span> Independent Android Development</div>
+    <section class="card" aria-labelledby="title">
+      <p class="eyebrow">Your support matters</p>
+      <h1 id="title">Support Development</h1>
+      <p class="intro">If you enjoy the work and want to support continued development, you can contribute using the QR code below.</p>
+      <div class="qr-shell">
+        <img src="./phonepe_qr.png" alt="PhonePe UPI payment QR code" width="656" height="656">
+      </div>
+      <p class="scan">Scan to contribute</p>
+      <p class="hint">Open your UPI app and scan the code to complete your payment.</p>
+      <div class="rule"></div>
+      <div class="secure">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <path d="M12 3 5 6v5c0 4.7 2.9 8.2 7 10 4.1-1.8 7-5.3 7-10V6l-7-3Z"/>
+          <path d="m9 12 2 2 4-4"/>
+        </svg>
+        Payments are handled by your UPI app
+      </div>
+    </section>
+    <footer>Thank you for supporting the work.</footer>
+  </main>
+</body>
+</html>
